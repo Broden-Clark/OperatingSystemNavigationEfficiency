@@ -13,8 +13,10 @@ cd "(path to "Windows Scripts" folder)"
 powershell -ExecutionPolicy Bypass -File .\WindowsTaskOne.ps1
 ```
 (Peter)
+```bash
 cd "C:\Users\peter\OneDrive\Desktop\OperatingSystemNavigationEfficiency-main\Windows Scripts"
 powershell -ExecutionPolicy Bypass -File .\WindowsTaskOne.ps1
+```
 
 ### Mac: 
 Load instructions to notes.
