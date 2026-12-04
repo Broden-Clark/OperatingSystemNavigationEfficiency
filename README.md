@@ -9,7 +9,7 @@ Have a notes/notepad window with instructions open in full screen. Upon closing 
 Load instructions to notepad. Run PowerShell as administrator 
 PowerShell: Run this command in the folder
 ```bash
-cd "(path to "Windows Scripts" folder)"
+cd
 powershell -ExecutionPolicy Bypass -File .\WindowsTaskOne.ps1
 ```
 
