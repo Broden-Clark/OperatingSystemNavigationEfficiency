@@ -46,7 +46,14 @@ $participantNumber = Get-LineCount -Path $csvPath
 # TASK
 # ============================================================
 
-# Start timer
+# Wait for Notepad to be closed before starting the timer.
+# If Notepad isn't running, the loop exits immediately.
+do {
+    $notepadOpen = @(Get-Process -Name 'notepad' -ErrorAction SilentlyContinue).Count -gt 0
+    if ($notepadOpen) { Start-Sleep -Milliseconds 50 }
+} until (-not $notepadOpen)
+
+# Start timer (Notepad has been closed)
 $stopwatch = [System.Diagnostics.Stopwatch]::StartNew()
 
 # Wait for Edge to open (a process with a visible window, so Edge's
